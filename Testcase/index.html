@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Testcase - Simple JS Test Runner</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Simple JS Test Runner</h1>
+
+    <section id="controls">
+      <button id="runAll">Run All Tests</button>
+      <button id="runFailing">Run Failing Only</button>
+      <label><input type="checkbox" id="autoScroll" checked> Auto-scroll to failures</label>
+    </section>
+
+    <section id="summary" class="card">
+      <strong>Summary:</strong>
+      <div id="summaryText">No tests run yet.</div>
+    </section>
+
+    <section id="results" class="card">
+      <ol id="resultsList"></ol>
+    </section>
+
+    <section id="examples" class="card">
+      <h2>Example Tests</h2>
+      <pre id="exampleCode"></pre>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

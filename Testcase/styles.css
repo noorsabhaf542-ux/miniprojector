@@ -1,0 +1,24 @@
+:root{
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --accent:#2b6ef6;
+  --success:#16a34a;
+  --danger:#ef4444;
+  --muted:#6b7280;
+}
+*{box-sizing:border-box}
+body{font-family:Segoe UI, Roboto, system-ui, Arial, sans-serif;background:var(--bg);margin:0;padding:24px;color:#111}
+main{max-width:900px;margin:0 auto}
+h1{margin:0 0 12px}
+.card{background:var(--card);padding:12px;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,0.06);margin-bottom:12px}
+#controls{display:flex;gap:12px;align-items:center;margin-bottom:8px}
+button{background:var(--accent);color:#fff;padding:8px 12px;border-radius:6px;border:none;cursor:pointer}
+button.secondary{background:#64748b}
+#resultsList{list-style:none;padding:0;margin:0}
+.test-item{padding:10px;border-bottom:1px solid #eef2ff;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.test-title{font-weight:600}
+.test-pass{color:var(--success)}
+.test-fail{color:var(--danger)}
+.small{font-size:13px;color:var(--muted)}
+pre{white-space:pre-wrap;word-break:break-word;background:#0b1220;color:#d1e8ff;padding:12px;border-radius:6px;overflow:auto}
+.fail-details{margin-top:8px;background:#fff5f5;padding:8px;border-radius:6px;border:1px solid #fee2e2}
